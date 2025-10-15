@@ -173,7 +173,6 @@
     (ok subscription-id)
   )
 )
-
 (define-public (process-payment (subscription-id uint) (current-time uint))
   (let
     (
