@@ -321,7 +321,6 @@
     (ok true)
   )
 )
-
 (define-public (update-subscription-interval 
   (subscription-id uint)
   (new-interval uint)
