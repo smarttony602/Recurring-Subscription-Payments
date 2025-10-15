@@ -221,7 +221,6 @@
     (ok true)
   )
 )
-
 (define-public (process-multiple-payments 
   (subscription-id uint) 
   (current-time uint)
