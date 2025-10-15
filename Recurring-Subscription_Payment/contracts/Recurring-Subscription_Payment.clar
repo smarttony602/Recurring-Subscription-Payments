@@ -302,7 +302,6 @@
     (ok true)
   )
 )
-
 (define-public (update-subscription-amount 
   (subscription-id uint)
   (new-amount uint))
