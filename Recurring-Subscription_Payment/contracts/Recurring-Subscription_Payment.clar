@@ -260,7 +260,6 @@
     (ok true)
   )
 )
-
 (define-public (cancel-subscription (subscription-id uint))
   (let
     (
