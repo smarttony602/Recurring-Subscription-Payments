@@ -106,7 +106,6 @@
     err-not-found
   )
 )
-
 ;; Public Functions
 (define-public (create-subscription 
   (merchant principal)
